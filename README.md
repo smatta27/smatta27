@@ -23,7 +23,7 @@ Project	Description	Tech
 |--------|-------------|------|
 | [SmartPark](https://github.com/smatta27/smartpark) | Real-time parking detector using YOLOv8 on Jetson Nano | Python, CV |
 | [RecipeBot](https://github.com/smatta27/recipe-bot) | GPT-4 powered assistant for recipe recommendations | GPT-4, Flask |
-| [Plant Disease Detection](https://github.com/smatta27/plant-disease) | ML classifier trained on 70K+ images using XGBoost and Bayesian tuning | XGBoost, CV |
+| [Scotty’s E-Commerce](https://github.com/smatta27/scottys-e-commerce) | Full-stack e-commerce site with dynamic product pages, cart, and checkout flow | JavaScript, React, Node.js |
 | [Income Prediction](https://github.com/smatta27/income-prediction) | Built and evaluated models to predict income from census data | Sklearn, Pandas |
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
