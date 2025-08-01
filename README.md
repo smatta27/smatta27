@@ -6,8 +6,7 @@ I’m a CS student at UC Riverside passionate about building useful, real-world 
 Right now, I’m diving deep into machine learning, computer vision, and backend engineering.
 
 🎓 Computer Science at UC Riverside  
-💻 Interests: Machine Learning, Backend Systems, Computer Vision  
-]
+💻 Interests: Machine Learning, Backend Systems, Cloud Computing, Computer Vision  
 📚 Currently learning: Multimodal ML, Efficient Model Deployment  
 📬 Reach me: sahithimatta@gmail.com | linkedin.com/in/sahithimatta
 
